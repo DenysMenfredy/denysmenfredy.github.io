@@ -1,6 +1,7 @@
 ---
 title: "RAG Is Easy to Demo. Making RAG Reliable Is Hard."
 description: "Practical RAG engineering with Python and SQL: current evidence, access controls, hybrid retrieval, citation checks, and measurable failure modes."
+category: 'AI / Machine Learning'
 publishedAt: '2026-10-21T15:00:00-03:00'
 tags:
   - RAG

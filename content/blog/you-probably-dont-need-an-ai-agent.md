@@ -1,6 +1,7 @@
 ---
 title: "You Probably Don't Need an AI Agent"
 description: "Choose between ordinary code, LLM workflows, and agents with a practical TypeScript example, clear control boundaries, and an evaluation plan."
+category: 'AI / Machine Learning'
 publishedAt: '2026-11-13T12:00:00-03:00'
 tags:
   - AI Engineering

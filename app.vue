@@ -7,17 +7,57 @@
 </template>
 
 <script setup lang="ts">
+import { authorJobTitle, authorLinks, authorName, canonicalUrl, siteDescription, siteName, siteUrl } from '~/utils/site'
+
+const route = useRoute()
+
 useHead({
   title: 'Denys Menfredy',
+  titleTemplate: (title) => {
+    if (!title || title === 'Denys Menfredy') return 'Denys Menfredy'
+    return `${title} | Denys Menfredy`
+  },
   meta: [
-    { name: "This is my personal website and blog", content: "My personal website and blog." } 
-  ]
-})
-useSeoMeta({
-    title: "Denys Menfredy",
-    ogTitle: "Denys Menfredy website and blog",
-    description: "This is my personal website and blog where you cand find more about me and the things that I'm currently working and learning about.",
-    ogDescription: "This is my personal website and blog where you cand find more about me and the things that I'm currently working and learning about."
+    { name: 'theme-color', content: '#F4F0E6' }
+  ],
+  link: [
+    { rel: 'canonical', href: () => canonicalUrl(route.path) },
+    { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }
+  ],
+  script: [{
+    type: 'application/ld+json',
+    innerHTML: JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'WebSite',
+          '@id': `${siteUrl}/#website`,
+          name: siteName,
+          url: siteUrl,
+          description: siteDescription,
+          inLanguage: 'en',
+          author: { '@id': `${siteUrl}/#person` }
+        },
+        {
+          '@type': 'Person',
+          '@id': `${siteUrl}/#person`,
+          name: authorName,
+          jobTitle: authorJobTitle,
+          url: canonicalUrl('/about'),
+          sameAs: authorLinks
+        }
+      ]
+    })
+  }]
 })
 
+useSeoMeta({
+  description: siteDescription,
+  ogTitle: 'Denys Menfredy',
+  ogDescription: 'Full-stack engineer building reliable AI systems, backend services, and modern web applications.',
+  ogType: 'website',
+  ogSiteName: 'Denys Menfredy',
+  ogUrl: () => canonicalUrl(route.path),
+  twitterCard: 'summary'
+})
 </script>

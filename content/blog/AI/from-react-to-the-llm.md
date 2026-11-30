@@ -1,6 +1,7 @@
 ---
 title: "From React to the LLM: Anatomy of a Production AI Feature"
 description: "Follow an AI feature from the React interface through authorization, retrieval, generation, streaming, and production monitoring."
+category: 'Architecture'
 publishedAt: '2026-10-19T16:47:35-03:00'
 tags:
   - Full-Stack

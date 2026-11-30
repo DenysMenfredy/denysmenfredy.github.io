@@ -1,6 +1,7 @@
 ---
 title: "LLMs Are Nondeterministic. Your Product Doesn't Have to Be."
 description: "A practical approach to LLM evaluation: define success, test real scenarios, catch regressions, and keep business rules under application control."
+category: 'AI / Machine Learning'
 publishedAt: '2026-10-17T10:11:37-03:00'
 tags:
   - AI Engineering

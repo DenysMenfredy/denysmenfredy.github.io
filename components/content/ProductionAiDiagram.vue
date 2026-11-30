@@ -1,8 +1,8 @@
 <template>
-    <figure class="production-ai-diagram not-prose my-10 overflow-hidden rounded-2xl border border-stone-200 bg-stone-100/70 dark:border-stone-700 dark:bg-stone-900">
-        <div class="border-b border-stone-200 px-5 py-5 dark:border-stone-700 sm:px-7">
-            <p class="m-0 text-xs font-semibold uppercase tracking-widest text-emerald-700 dark:text-emerald-400">{{ kind === 'architecture' ? 'Request architecture' : 'UI lifecycle' }}</p>
-            <h3 class="m-0 mt-2 text-xl font-semibold leading-snug text-stone-950 dark:text-stone-50">{{ kind === 'architecture' ? 'From click to saved draft' : 'Provisional text becomes a reviewable draft' }}</h3>
+    <figure class="production-ai-diagram not-prose my-10 overflow-hidden rounded-xs border border-rule bg-paper-deep/70 dark:border-night-rule dark:bg-night-surface">
+        <div class="border-b border-rule px-5 py-5 dark:border-night-rule sm:px-7">
+            <p class="m-0 text-xs font-medium text-pine dark:text-mint">{{ kind === 'architecture' ? 'Request architecture' : 'UI lifecycle' }}</p>
+            <h3 class="m-0 mt-2 text-xl font-semibold leading-snug text-ink dark:text-paper">{{ kind === 'architecture' ? 'From click to saved draft' : 'Provisional text becomes a reviewable draft' }}</h3>
         </div>
 
         <div v-if="kind === 'architecture'" class="px-5 py-6 sm:px-7">
@@ -15,11 +15,11 @@
 
             <p class="connector"><span aria-hidden="true">↓ </span>Authorized scope enters orchestration</p>
 
-            <section class="rounded-xl border border-emerald-700/25 bg-emerald-50/60 p-4 dark:border-emerald-400/30 dark:bg-emerald-950/30">
-                <h4 class="m-0 mb-4 text-sm font-semibold text-emerald-800 dark:text-emerald-300">Inside the FastAPI workflow</h4>
+            <section class="rounded-xs border border-pine/25 bg-pine/5 p-4 dark:border-mint/30 dark:bg-pine-deep/30">
+                <h4 class="m-0 mb-4 text-sm font-semibold text-pine-deep dark:text-mint">Inside the FastAPI workflow</h4>
                 <ol class="m-0 list-none space-y-3 p-0">
                     <li v-for="(step, index) in workflow" :key="step.title" class="diagram-node flex gap-3">
-                        <span aria-hidden="true" class="text-sm font-semibold text-emerald-700 dark:text-emerald-400">{{ index + 1 }}</span>
+                        <span aria-hidden="true" class="text-sm font-semibold text-pine dark:text-mint">{{ index + 1 }}</span>
                         <div class="min-w-0">
                             <h5>{{ step.title }}</h5>
                             <p>{{ step.description }}</p>
@@ -28,15 +28,15 @@
                 </ol>
             </section>
 
-            <div class="return-path mt-4 rounded-lg border border-emerald-700/25 px-4 py-3 dark:border-emerald-400/30">
-                <p class="m-0 text-sm font-semibold leading-6 text-emerald-800 dark:text-emerald-300"><span aria-hidden="true">↩ </span>Response: FastAPI → optional BFF → React</p>
-                <p class="m-0 mt-1 text-sm leading-6 text-stone-600 dark:text-stone-300">Stream provisional text and report the final generation status through the API.</p>
+            <div class="return-path mt-4 rounded-xs border border-pine/25 px-4 py-3 dark:border-mint/30">
+                <p class="m-0 text-sm font-semibold leading-6 text-pine-deep dark:text-mint"><span aria-hidden="true">↩ </span>Response: FastAPI → optional BFF → React</p>
+                <p class="m-0 mt-1 text-sm leading-6 text-moss dark:text-night-moss">Stream provisional text and report the final generation status through the API.</p>
             </div>
 
-            <aside class="mt-5 rounded-xl border border-dashed border-stone-300 p-4 dark:border-stone-600" aria-label="Separate background ingestion branch">
-                <h4 class="m-0 text-sm font-semibold text-stone-900 dark:text-stone-100">Separate branch: document ingestion</h4>
-                <p class="m-0 mt-2 text-sm leading-6 text-stone-700 dark:text-stone-200">Documents → durable queue → worker → policy store</p>
-                <p class="m-0 mt-1 text-sm leading-6 text-stone-600 dark:text-stone-300">Feeds policy retrieval in step 1. Runs independently of the interactive request.</p>
+            <aside class="mt-5 rounded-xs border border-dashed border-rule p-4 dark:border-night-rule" aria-label="Separate background ingestion branch">
+                <h4 class="m-0 text-sm font-semibold text-ink dark:text-paper">Separate branch: document ingestion</h4>
+                <p class="m-0 mt-2 text-sm leading-6 text-ink dark:text-paper">Documents → durable queue → worker → policy store</p>
+                <p class="m-0 mt-1 text-sm leading-6 text-moss dark:text-night-moss">Feeds policy retrieval in step 1. Runs independently of the interactive request.</p>
             </aside>
         </div>
 
@@ -60,8 +60,8 @@
                 <p>Enable human review of the saved draft. Sending is a separate authorized action.</p>
             </div>
 
-            <div class="mt-5 border-t border-stone-200 pt-5 dark:border-stone-700">
-                <p class="m-0 mb-3 text-sm font-semibold text-stone-700 dark:text-stone-200">Other outcomes while generating</p>
+            <div class="mt-5 border-t border-rule pt-5 dark:border-night-rule">
+                <p class="m-0 mb-3 text-sm font-semibold text-ink dark:text-paper">Other outcomes while generating</p>
                 <ul class="m-0 grid list-none gap-3 p-0 sm:grid-cols-2">
                     <li class="diagram-node">
                         <h4><span aria-hidden="true">↳ </span>Failed</h4>
@@ -75,7 +75,7 @@
             </div>
         </div>
 
-        <figcaption class="border-t border-stone-200 px-5 py-4 text-sm leading-6 text-stone-600 dark:border-stone-700 dark:text-stone-300 sm:px-7">
+        <figcaption class="border-t border-rule px-5 py-4 text-sm leading-6 text-moss dark:border-night-rule dark:text-night-moss sm:px-7">
             {{ kind === 'architecture' ? 'Authorization precedes retrieval. Provider credentials and access checks stay on the server.' : 'Associate every update with its generation ID so an older response cannot overwrite the current draft.' }}
         </figcaption>
     </figure>
@@ -99,20 +99,20 @@ const workflow = [
 
 <style scoped>
 .diagram-node {
-    @apply m-0 rounded-lg border border-stone-200 bg-white p-4 dark:border-stone-700 dark:bg-stone-950;
+    @apply m-0 rounded-xs border border-rule bg-paper p-4 dark:border-night-rule dark:bg-night;
 }
 
 .diagram-node h4,
 .diagram-node h5 {
-    @apply m-0 text-base font-semibold leading-6 text-stone-950 dark:text-stone-50;
+    @apply m-0 text-base font-semibold leading-6 text-ink dark:text-paper;
 }
 
 .diagram-node p {
-    @apply m-0 mt-1 text-sm leading-6 text-stone-600 dark:text-stone-300;
+    @apply m-0 mt-1 text-sm leading-6 text-moss dark:text-night-moss;
 }
 
 .connector {
-    @apply my-3 text-center text-sm font-medium leading-6 text-emerald-800 dark:text-emerald-300;
+    @apply my-3 text-center text-sm font-medium leading-6 text-pine-deep dark:text-mint;
 }
 
 .request-path {
@@ -125,12 +125,12 @@ const workflow = [
 
 .request-path li:not(:last-child)::after {
     content: '↓';
-    @apply absolute -bottom-7 left-1/2 flex h-7 items-center text-emerald-700 dark:text-emerald-400;
+    @apply absolute -bottom-7 left-1/2 flex h-7 items-center text-pine dark:text-mint;
     transform: translateX(-50%);
 }
 
 .success-node {
-    @apply border-emerald-700/30 bg-emerald-50 dark:border-emerald-400/40 dark:bg-emerald-950/50;
+    @apply border-pine/30 bg-pine/5 dark:border-mint/40 dark:bg-pine-deep/50;
 }
 
 @media (min-width: 640px) {

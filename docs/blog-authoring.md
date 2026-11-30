@@ -8,6 +8,7 @@ Start each file with frontmatter:
 ---
 title: 'What I learned building a small search feature'
 description: 'The indexing approach I tried, the tradeoffs I found, and what I would change next.'
+category: 'Engineering'
 publishedAt: '2026-10-06T09:00:00-03:00'
 tags: ['search', 'full-stack']
 ---
@@ -17,7 +18,8 @@ tags: ['search', 'full-stack']
 | --- | --- | --- |
 | `title` | Yes | Post title, shown on the page and in previews. |
 | `description` | Yes | One or two sentences about what the reader will learn; 10–300 characters. |
-| `publishedAt` | Yes | Original publication time in ISO 8601 format with a timezone. The blog sorts by this value and displays dates in Belém time. |
+| `category` | Yes | One of `Engineering`, `AI / Machine Learning`, `Architecture`, `Tutorials`, `Personal`, or `Career`. Used for the blog index filters and article metadata. |
+| `publishedAt` | Yes | Original publication time in ISO 8601 format with a timezone. The blog sorts by this value and displays dates in UTC. |
 | `updatedAt` | No | Time of a substantive revision, in the same format. Do not change `publishedAt` when updating a post. |
 | `tags` | No | A short list of topics; defaults to an empty list. |
 | `image` | No | Cover image path under `public/`, for example `/images/blog/my-post/cover.webp`. Shown above the article and used in social previews. |

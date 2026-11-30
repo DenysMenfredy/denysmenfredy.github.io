@@ -11,47 +11,109 @@ export default {
   ],
   theme: {
     extend: {
-        colors: {
-            'bg-black': '#020202',
-            'green-darker': '#0D2818',
-            'green-dark': '#04471C',
-            'green': '#059669',
-            'green-light': '#16DB65'
+      colors: {
+        paper: '#F4F0E6',
+        'paper-deep': '#EAE4D6',
+        ink: '#161B16',
+        moss: '#5E6B5C',
+        pine: {
+          DEFAULT: '#0B5D43',
+          deep: '#073B2B',
         },
-        typography: () => ({
-            DEFAULT: {
-                css: {
-                    pre: {
-                        'background-color': '#f6f8fa',
-                        color: '#24292e',
-                        border: '1px solid #d0d7de',
-                    },
-                    'code::before': {
-                        content: '""',
-                    },
-                    'code::after': {
-                        content: '""',
-                    },
-                    code: {
-                        'background-color': '#e7e5e4',
-                        color: '#065f46',
-                    },
-                },
+        mint: '#9AD9BE',
+        amber: '#B26B1F',
+        'amber-light': '#E7C08B',
+        rule: '#D6D0C0',
+        night: '#0C110E',
+        'night-surface': '#141B16',
+        'night-rule': '#283329',
+        'night-moss': '#A6B2A5',
+      },
+      fontFamily: {
+        display: ['"Instrument Serif"', 'Georgia', 'serif'],
+        sans: ['"Instrument Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        mono: ['"IBM Plex Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+      },
+      borderRadius: {
+        xs: '2px',
+      },
+      maxWidth: {
+        article: '68ch',
+      },
+      typography: () => ({
+        DEFAULT: {
+          css: {
+            '--tw-prose-body': '#2A322A',
+            '--tw-prose-headings': '#161B16',
+            '--tw-prose-lead': '#4E5A4D',
+            '--tw-prose-links': '#0B5D43',
+            '--tw-prose-bold': '#161B16',
+            '--tw-prose-counters': '#5E6B5C',
+            '--tw-prose-bullets': '#AEB8AA',
+            '--tw-prose-hr': '#D6D0C0',
+            '--tw-prose-quotes': '#161B16',
+            '--tw-prose-quote-borders': '#0B5D43',
+            '--tw-prose-captions': '#5E6B5C',
+            '--tw-prose-kbd': '#161B16',
+            '--tw-prose-kbd-shadows': 'rgba(22, 27, 22, 0.1)',
+            '--tw-prose-code': '#0B5D43',
+            '--tw-prose-pre-code': '#24292e',
+            '--tw-prose-pre-bg': '#F0EBDF',
+            '--tw-prose-th-borders': '#D6D0C0',
+            '--tw-prose-td-borders': '#E5DFD2',
+            pre: {
+              'background-color': '#F0EBDF',
+              color: '#24292e',
+              border: '1px solid #D6D0C0',
+              'border-radius': '2px',
             },
-            invert: {
-                css: {
-                    pre: {
-                        'background-color': '#24292e',
-                        color: '#e1e4e8',
-                        'border-color': '#444d56',
-                    },
-                    code: {
-                        'background-color': '#292524',
-                        color: '#6ee7b7',
-                    },
-                },
+            code: {
+              'background-color': '#E9E3D5',
+              color: '#0B5D43',
+              'border-radius': '2px',
+              padding: '0.15em 0.35em',
+              'font-weight': '500',
             },
-        }),
+            'code::before': {
+              content: '""',
+            },
+            'code::after': {
+              content: '""',
+            },
+          },
+        },
+        invert: {
+          css: {
+            '--tw-prose-body': '#D9DED5',
+            '--tw-prose-headings': '#F4F0E6',
+            '--tw-prose-lead': '#B7C1B7',
+            '--tw-prose-links': '#9AD9BE',
+            '--tw-prose-bold': '#F4F0E6',
+            '--tw-prose-counters': '#A6B2A5',
+            '--tw-prose-bullets': '#4F5C51',
+            '--tw-prose-hr': '#283329',
+            '--tw-prose-quotes': '#F4F0E6',
+            '--tw-prose-quote-borders': '#9AD9BE',
+            '--tw-prose-captions': '#A6B2A5',
+            '--tw-prose-kbd': '#F4F0E6',
+            '--tw-prose-kbd-shadows': 'rgba(244, 240, 230, 0.1)',
+            '--tw-prose-code': '#9AD9BE',
+            '--tw-prose-pre-code': '#D9DED5',
+            '--tw-prose-pre-bg': '#141B16',
+            '--tw-prose-th-borders': '#283329',
+            '--tw-prose-td-borders': '#283329',
+            pre: {
+              'background-color': '#141B16',
+              color: '#D9DED5',
+              'border-color': '#283329',
+            },
+            code: {
+              'background-color': '#1B241D',
+              color: '#9AD9BE',
+            },
+          },
+        },
+      }),
     },
   },
   plugins: [
