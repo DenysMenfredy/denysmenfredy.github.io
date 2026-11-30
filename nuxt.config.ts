@@ -4,8 +4,26 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   css: ['~/assets/css/main.css'],
   pages: true,
+  app: {
+    head: {
+      htmlAttrs: { lang: 'en' },
+      link: [
+        { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
+        { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: 'anonymous' },
+        {
+          rel: 'stylesheet',
+          href: 'https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap'
+        }
+      ]
+    }
+  },
   typescript: {
     shim: false
+  },
+  nitro: {
+    prerender: {
+      routes: ['/sitemap.xml'],
+    },
   },
   postcss: {
     plugins: {
@@ -33,7 +51,7 @@ export default defineNuxtConfig({
       anchorLinks: false
     }
   },
-  modules: ['nuxt-icon', "@nuxt/image", "@nuxt/content", '@nuxtjs/color-mode'],
+  modules: ["@nuxt/image", "@nuxt/content", '@nuxtjs/color-mode'],
   colorMode: {
     classSuffix: '',
     preference: 'system',

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://denysmenfredy.github.io/sitemap.xml

@@ -1,6 +1,7 @@
 ---
 title: 'Basic Data Types: Strings'
 description: 'A practical introduction to Python strings, including indexing, common operations, and mistakes.'
+category: 'Tutorials'
 publishedAt: '2025-10-08T01:02:01-03:00'
 tags: ['python', 'fundamentals']
 ---

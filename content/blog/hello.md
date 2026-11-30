@@ -1,6 +1,7 @@
 ---
 title: 'Hello World'
 description: 'Why I started this blog and what I plan to learn and build in public.'
+category: 'Personal'
 publishedAt: '2024-03-26T12:23:00-03:00'
 updatedAt: '2025-08-26T01:39:00-03:00'
 ---

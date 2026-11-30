@@ -2,6 +2,9 @@
   "name": "nuxt-app",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": "^26.13.1"
+  },
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
@@ -28,7 +31,7 @@
   },
   "dependencies": {
     "@nuxt/content": "^3.6.3",
-    "better-sqlite3": "^12.2.0",
+    "better-sqlite3": "^12.11.1",
     "npm-check-updates": "^18.0.2"
   }
 }

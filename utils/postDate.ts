@@ -2,7 +2,7 @@ const postDateFormatter = new Intl.DateTimeFormat('en-US', {
   year: 'numeric',
   month: 'short',
   day: 'numeric',
-  timeZone: 'America/Belem',
+  timeZone: 'UTC',
 })
 
 export function formatPostDate(date: string | Date): string {

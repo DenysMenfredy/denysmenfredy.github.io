@@ -11,47 +11,112 @@ export default {
   ],
   theme: {
     extend: {
-        colors: {
-            'bg-black': '#020202',
-            'green-darker': '#0D2818',
-            'green-dark': '#04471C',
-            'green': '#059669',
-            'green-light': '#16DB65'
+      colors: {
+        paper: '#FAFAF8',
+        'paper-deep': '#F1F4F1',
+        surface: '#FFFFFF',
+        ink: '#17211D',
+        moss: '#5F6D65',
+        muted: '#65726A',
+        pine: {
+          DEFAULT: '#087F5B',
+          deep: '#066B4D',
         },
-        typography: () => ({
-            DEFAULT: {
-                css: {
-                    pre: {
-                        'background-color': '#f6f8fa',
-                        color: '#24292e',
-                        border: '1px solid #d0d7de',
-                    },
-                    'code::before': {
-                        content: '""',
-                    },
-                    'code::after': {
-                        content: '""',
-                    },
-                    code: {
-                        'background-color': '#e7e5e4',
-                        color: '#065f46',
-                    },
-                },
+        mint: '#42C995',
+        amber: '#B26B1F',
+        'amber-light': '#E7C08B',
+        rule: '#DDE4DE',
+        night: '#0D1110',
+        'night-surface': '#141A18',
+        'night-rule': '#29352F',
+        'night-moss': '#A3B0A8',
+        'night-muted': '#8B9A91',
+      },
+      fontFamily: {
+        display: ['"Chakra Petch"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        sans: ['"Instrument Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        mono: ['"IBM Plex Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+      },
+      borderRadius: {
+        xs: '2px',
+      },
+      maxWidth: {
+        article: '68ch',
+      },
+      typography: () => ({
+        DEFAULT: {
+          css: {
+            '--tw-prose-body': '#2B3831',
+            '--tw-prose-headings': '#17211D',
+            '--tw-prose-lead': '#4D5C54',
+            '--tw-prose-links': '#087F5B',
+            '--tw-prose-bold': '#17211D',
+            '--tw-prose-counters': '#5F6D65',
+            '--tw-prose-bullets': '#A9B7AE',
+            '--tw-prose-hr': '#DDE4DE',
+            '--tw-prose-quotes': '#17211D',
+            '--tw-prose-quote-borders': '#087F5B',
+            '--tw-prose-captions': '#5F6D65',
+            '--tw-prose-kbd': '#17211D',
+            '--tw-prose-kbd-shadows': 'rgba(23, 33, 29, 0.1)',
+            '--tw-prose-code': '#087F5B',
+            '--tw-prose-pre-code': '#24292e',
+            '--tw-prose-pre-bg': '#F1F4F1',
+            '--tw-prose-th-borders': '#DDE4DE',
+            '--tw-prose-td-borders': '#E9EFEA',
+            pre: {
+              'background-color': '#F1F4F1',
+              color: '#24292e',
+              border: '1px solid #DDE4DE',
+              'border-radius': '2px',
             },
-            invert: {
-                css: {
-                    pre: {
-                        'background-color': '#24292e',
-                        color: '#e1e4e8',
-                        'border-color': '#444d56',
-                    },
-                    code: {
-                        'background-color': '#292524',
-                        color: '#6ee7b7',
-                    },
-                },
+            code: {
+              'background-color': '#E6F0EA',
+              color: '#087F5B',
+              'border-radius': '2px',
+              padding: '0.15em 0.35em',
+              'font-weight': '400',
             },
-        }),
+            'code::before': {
+              content: '""',
+            },
+            'code::after': {
+              content: '""',
+            },
+          },
+        },
+        invert: {
+          css: {
+            '--tw-prose-body': '#D3DDD6',
+            '--tw-prose-headings': '#E7EEE9',
+            '--tw-prose-lead': '#B5C2BA',
+            '--tw-prose-links': '#42C995',
+            '--tw-prose-bold': '#E7EEE9',
+            '--tw-prose-counters': '#A3B0A8',
+            '--tw-prose-bullets': '#4C5B52',
+            '--tw-prose-hr': '#29352F',
+            '--tw-prose-quotes': '#E7EEE9',
+            '--tw-prose-quote-borders': '#42C995',
+            '--tw-prose-captions': '#A3B0A8',
+            '--tw-prose-kbd': '#E7EEE9',
+            '--tw-prose-kbd-shadows': 'rgba(231, 238, 233, 0.1)',
+            '--tw-prose-code': '#42C995',
+            '--tw-prose-pre-code': '#D3DDD6',
+            '--tw-prose-pre-bg': '#141A18',
+            '--tw-prose-th-borders': '#29352F',
+            '--tw-prose-td-borders': '#29352F',
+            pre: {
+              'background-color': '#141A18',
+              color: '#D3DDD6',
+              'border-color': '#29352F',
+            },
+            code: {
+              'background-color': '#1A2320',
+              color: '#42C995',
+            },
+          },
+        },
+      }),
     },
   },
   plugins: [

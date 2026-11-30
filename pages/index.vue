@@ -1,29 +1,50 @@
 <template>
-    <section class="w-full h-screen flex items-start lg:items-center justify-center pt-8 md:pt-16 lg:pt-0">
-        <div class="w-5/6 flex flex-col items-center justify-start lg:justify-center space-y-8 md:w-4/5 lg:w-3/5 text-stone-900 dark:text-slate-100">
-            <h1 class="w-full text-5xl md:text-7xl text-center">Hi! I'm Denys 👋</h1>
-            <p class="text-2xl w-full text-center md:w-2/3 lg:w-2/3">I use code to solve problems. 
-                I like to build and train AI models and code full-stack modern web applications. </p>
-            <div class="flex space-x-6">
-                <NuxtLink to="https://github.com/DenysMenfredy" target="_blank">
-                    <Icon name="uil:github" size="42" />
-                </NuxtLink>
-                <NuxtLink to="https://linkedin.com/in/denysmenfredy" target="_blank">
-                    <Icon name="uil:linkedin" size="42" />
-                </NuxtLink>
-                <a href="/files/resume_2024_mle.pdf" target="_blank" download="resume_2024_mle.pdf">
-                    <Icon name="uil:document" size="42" />
+    <div class="flex flex-1 flex-col">
+        <section aria-labelledby="hero-name" class="mx-auto flex w-full max-w-6xl flex-1 flex-col justify-center px-5 py-12 sm:px-8 sm:py-16">
+            <h1 id="hero-name" aria-label="Denys Menfredy" class="hero-name font-display text-[clamp(3.5rem,16.5vw,12rem)] font-semibold uppercase leading-[0.85] tracking-[-0.035em] text-ink dark:text-paper">
+                <span class="block overflow-hidden pb-[0.04em]" aria-hidden="true">
+                    <span class="hero-line block" style="--hero-delay: 100ms">Denys</span>
+                </span>
+                <span class="block overflow-hidden pb-[0.04em]" aria-hidden="true">
+                    <span class="hero-line hero-outline block" style="--hero-delay: 200ms">Menfredy</span>
+                </span>
+            </h1>
+
+            <div class="hero-reveal mt-10 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap sm:items-center" style="--hero-delay: 420ms">
+                <a
+                    href="https://linkedin.com/in/denysmenfredy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center border border-rule px-4 py-3 text-sm font-medium text-ink transition duration-200 ease-out hover:-translate-y-0.5 hover:border-pine hover:text-pine motion-reduce:transform-none dark:border-night-rule dark:text-paper dark:hover:border-mint dark:hover:text-mint"
+                >
+                    LinkedIn
+                </a>
+                <a
+                    href="https://github.com/DenysMenfredy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center border border-rule px-4 py-3 text-sm font-medium text-ink transition duration-200 ease-out hover:-translate-y-0.5 hover:border-pine hover:text-pine motion-reduce:transform-none dark:border-night-rule dark:text-paper dark:hover:border-mint dark:hover:text-mint"
+                >
+                    GitHub
+                </a>
+                <a
+                    href="/files/resume_2026_FS_Nov.pdf"
+                    download="resume_2026_FS_Nov.pdf"
+                    class="col-span-2 inline-flex items-center justify-center bg-pine px-5 py-3 text-sm font-medium text-paper transition duration-200 ease-out hover:-translate-y-0.5 hover:bg-pine-deep motion-reduce:transform-none dark:bg-mint dark:text-night dark:hover:bg-paper sm:col-auto"
+                >
+                    Download Résumé
                 </a>
             </div>
-        </div>
-    </section>
+        </section>
+    </div>
 </template>
 
 <script setup lang="ts">
-
+useSeoMeta({
+    title: 'Denys Menfredy',
+    description: 'Software engineer building reliable AI systems and full-stack products. Notes on production AI, architecture, and engineering.',
+    ogTitle: 'Denys Menfredy — Software engineer',
+    ogDescription: 'Software engineer building reliable AI systems and full-stack products. Notes on production AI, architecture, and engineering.',
+    ogType: 'website',
+})
 </script>
-
-<style>
-
-
-</style>
