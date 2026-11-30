@@ -55,7 +55,7 @@
 const links = [
     { label: 'GitHub', href: 'https://github.com/DenysMenfredy', note: '@DenysMenfredy', external: true },
     { label: 'LinkedIn', href: 'https://linkedin.com/in/denysmenfredy', note: 'in/denysmenfredy', external: true },
-    { label: 'Résumé', href: '/files/resume_2024_mle.pdf', note: 'PDF', external: false, download: 'resume_2024_mle.pdf' },
+    { label: 'Résumé', href: '/files/resume_2026_FS_Nov.pdf', note: 'PDF', external: false, download: 'resume_2026_FS_Nov.pdf' },
 ]
 
 useSeoMeta({

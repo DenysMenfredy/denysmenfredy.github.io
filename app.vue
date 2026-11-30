@@ -18,7 +18,8 @@ useHead({
     return `${title} | Denys Menfredy`
   },
   meta: [
-    { name: 'theme-color', content: '#F4F0E6' }
+    { name: 'theme-color', content: '#FAFAF8', media: '(prefers-color-scheme: light)' },
+    { name: 'theme-color', content: '#0D1110', media: '(prefers-color-scheme: dark)' }
   ],
   link: [
     { rel: 'canonical', href: () => canonicalUrl(route.path) },

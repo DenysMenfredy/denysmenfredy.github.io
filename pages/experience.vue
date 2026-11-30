@@ -125,7 +125,7 @@
             <div class="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-14 sm:px-8 sm:py-16 md:flex-row md:items-end md:justify-between">
                 <div>
                     <h2 class="max-w-2xl font-display text-4xl tracking-tight sm:text-5xl">Let's build reliable products.</h2>
-                    <p class="mt-3 max-w-xl text-base leading-7 text-paper/70">Open to full-time roles, consulting, and technical conversations.</p>
+                    <p class="mt-3 max-w-xl text-base leading-7 text-paper/85">Open to full-time roles, consulting, and technical conversations.</p>
                 </div>
                 <div class="flex flex-wrap gap-3 text-sm font-medium">
                     <a href="mailto:denys.menfredy7@gmail.com" class="border border-paper/30 px-5 py-3 text-paper transition-colors hover:bg-paper hover:text-pine-deep">Email</a>
